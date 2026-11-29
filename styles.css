@@ -46,3 +46,13 @@
   .package-featured{transform:none}
   .featured-badge{position:static;align-self:flex-start;margin-bottom:1rem}
 }
+
+
+/* Instagram bio and WhatsApp contact */
+.site-header{gap:1rem}
+.header-whatsapp{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:#25d366;color:#07180d;padding:.65rem 1rem;font-weight:800;font-size:.88rem}
+.final-actions{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap}
+.button-whatsapp{background:#25d366;color:#07180d}
+.whatsapp-float{position:fixed;right:1rem;bottom:1rem;z-index:80;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:#25d366;color:#07180d;padding:.9rem 1.15rem;font-weight:800;box-shadow:0 14px 35px rgba(0,0,0,.38);transition:transform .2s ease}
+.whatsapp-float:hover{transform:translateY(-2px)}
+@media (max-width:600px){.site-header{justify-content:flex-end}.header-whatsapp{display:inline-flex;font-size:.8rem;padding:.6rem .8rem}.whatsapp-float{bottom:.8rem;right:.8rem}.final-actions{flex-direction:column;align-items:stretch}.final-actions .button{width:100%}footer div{flex-wrap:wrap;justify-content:center}}
