@@ -63,3 +63,12 @@
 footer div a{display:inline-flex;align-items:center;gap:.35rem}
 .whatsapp-float{width:auto;height:auto;padding:.9rem 1.15rem}
 .whatsapp-float .whatsapp-icon{width:1.45rem;height:1.45rem}
+
+/* Video preview and simplified page layout */
+.preview-media{min-width:0}
+.video-preview{width:min(100%,420px);margin:0 auto 2rem;overflow:hidden;border:1px solid rgba(36,21,28,.16);border-radius:20px;background:#100b10;box-shadow:0 20px 50px rgba(43,20,30,.2)}
+.video-preview video{display:block;width:100%;max-height:75vh;aspect-ratio:9/16;object-fit:cover;background:#100b10}
+.preview-section .preview-copy{align-self:start}
+.preview-section .preview-copy h2{font-size:clamp(2.5rem,4.5vw,4.5rem)}
+@media(max-width:900px){.preview-section{grid-template-columns:1fr;gap:2rem}.preview-section .preview-copy{margin-bottom:0}.video-preview{margin-bottom:1.5rem}}
+@media(max-width:600px){.hero{min-height:auto;padding-top:7rem;padding-bottom:3.5rem}.hero h1{font-size:clamp(3rem,14vw,5rem)}.hero-art{width:min(78%,390px)}.hero-actions{margin:1.5rem 0 0}.preview-section{padding-top:4rem;padding-bottom:4rem}.video-preview{border-radius:14px}}
